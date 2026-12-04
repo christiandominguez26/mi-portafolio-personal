@@ -1,0 +1,5 @@
+.about-me-container {
+    height: 100vh; /* Ocupa la pantalla completa */
+    background-color: var(--color-base); /* Café oscuro */
+    color: var(--color-light); /* Blanco hueso */
+}
